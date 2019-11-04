@@ -27,5 +27,6 @@
 * Advanced
 
 ### Test Environment
-* Current Setup
-* Devices
+* Appliance setup
+* Tested devices
+
