@@ -13,7 +13,7 @@
 
 
 ### Virtualization 
-* Passthrough
+* [Passthrough](passthrough)
 * Networking
 
 ### LWM2M
@@ -22,7 +22,7 @@
 
 ### Use
 * Interface
-* Query example
+* [Query example](query)
 * [Mutation example](mutation)
 * Advanced
 
