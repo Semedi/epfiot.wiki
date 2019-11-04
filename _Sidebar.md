@@ -1,4 +1,3 @@
-## Index
 ### Introduction
 * Brief Intro
 * Generic requirements
