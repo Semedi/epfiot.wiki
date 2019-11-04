@@ -3,6 +3,15 @@
 * Generic requirements
 * Technologies
 
+### Architecture
+* Overview
+* Core application
+* Virtualization driver
+* Service
+  * backend
+  * frontend
+
+
 ### Virtualization 
 * Passthrough
 * Networking
