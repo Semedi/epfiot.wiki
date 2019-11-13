@@ -2,6 +2,9 @@
 * [Brief Intro](home)
 * Generic requirements
 * Technologies
+* Installation
+    * [Passthrough](passthrough)
+    * Networking
 
 ### Architecture
 * Overview
@@ -12,9 +15,7 @@
   * frontend
 
 
-### Virtualization 
-* [Passthrough](passthrough)
-* Networking
+
 
 ### LWM2M
 * Importance inside the project
