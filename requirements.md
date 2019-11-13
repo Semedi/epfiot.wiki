@@ -10,7 +10,7 @@
 
 ### Appliance
 * Linux
-* Golang
-* gcc
-* ssh client
+    * Golang
+    * gcc
+    * ssh client
 
