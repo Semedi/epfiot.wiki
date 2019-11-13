@@ -13,13 +13,9 @@
 * Service
   * backend
   * frontend
+* LWM2M
 
 
-
-
-### LWM2M
-* Importance inside the project
-* Integration
 
 ### Use
 * Interface
