@@ -10,3 +10,4 @@ This is a list of recommended boards:
     * [Intel Core i3-8109U](https://ark.intel.com/content/www/es/es/ark/products/135936/intel-core-i3-8109u-processor-4m-cache-up-to-3-60-ghz.html)
     * [Intel Core i5-8259U](https://ark.intel.com/content/www/es/es/ark/products/135935/intel-core-i5-8259u-processor-6m-cache-up-to-3-80-ghz.html)
 * [Gigabyte Brix](https://www.pccomponentes.com/gigabyte-brix-intel-core-i3-8130u)
+* [Udoo BOLT](https://www.udoo.org/udoo-bolt/)
