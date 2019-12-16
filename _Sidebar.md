@@ -1,7 +1,7 @@
 ### Introduction
 * [Brief Intro](home)
 * Generic requirements
-   * [recommended mini-boards](mini_boards)
+   * [recommended mini-boards](hardware-recommendation)
 * Technologies
 * Installation
     * [Passthrough](passthrough)
