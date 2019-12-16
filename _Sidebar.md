@@ -1,10 +1,12 @@
 ### Introduction
 * [Brief Intro](home)
 * Generic requirements
+   * [recommended mini-boards](mini_boards)
 * Technologies
 * Installation
     * [Passthrough](passthrough)
     * Networking
+
 
 ### Architecture
 * Overview
