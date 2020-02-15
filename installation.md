@@ -11,5 +11,5 @@ irqbypass              16384  1 kvm
 ### install dependencies:
 
 ```
-sudo apt install qemu libvirt0 libvirt-clients libvirt-daemon
+sudo apt install qemu libvirt0 libvirt-clients libvirt-daemon ovmf
 ```
