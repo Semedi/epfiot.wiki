@@ -3,7 +3,7 @@
 * Generic requirements
    * [recommended mini-boards](hardware-recommendation)
 * Technologies
-* Installation
+* [Installation](installation)
     * [Passthrough](passthrough)
     * Networking
 
