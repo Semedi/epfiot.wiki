@@ -5,7 +5,9 @@
 ```
 query{
   getVms {
-    id, name
+    id, name, state, things{
+      name
+    }
   }
 }
 ```
@@ -16,12 +18,46 @@ response:
   "data": {
     "getVms": [
       {
-        "id": "9",
-        "name": "TinyCore"
+        "id": "1",
+        "name": "infra1",
+        "state": "RUNNING",
+        "things": [
+          {
+            "name": "sensor1"
+          },
+          {
+            "name": "sensor2"
+          },
+          {
+            "name": "sensor3"
+          },
+          {
+            "name": "sensor4"
+          }
+        ]
       },
       {
-        "id": "10",
-        "name": "void"
+        "id": "2",
+        "name": "infra2",
+        "state": "RUNNING",
+        "things": [
+          {
+            "name": "sensor5"
+          },
+          {
+            "name": "sensor6"
+          }
+        ]
+      },
+      {
+        "id": "3",
+        "name": "infra3",
+        "state": "RUNNING",
+        "things": [
+          {
+            "name": "sensor7"
+          }
+        ]
       }
     ]
   }
